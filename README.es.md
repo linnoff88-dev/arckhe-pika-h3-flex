@@ -1,6 +1,6 @@
 # Pika H3 Flex en DGX
 
-[![Pika H3 Flex en DGX](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![Pika H3 Flex en DGX](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-pika-h3-flex/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Un kit para ejecutar **Pika H3 Flex** en tu propia computadora, sin nube y sin p
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-pika-h3-flex/guia/es/**
 
 ## El proceso, de principio a fin
 

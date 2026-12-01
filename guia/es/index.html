@@ -1,25 +1,26 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pika H3 Flex en el DGX — video con sonido en 6 pasos, local</title>
 <meta name="description" content="Kit para correr Pika H3 Flex (video con audio, pesos abiertos, 6 pasos) en ComfyUI en un DGX Spark: descarga, memoria unificada, generador y ejemplos.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-pika-h3-flex/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-pika-h3-flex/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-pika-h3-flex/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -50,7 +51,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -84,7 +85,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -121,7 +122,7 @@
     <a class="sec" href="#exemplos">Ejemplos</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/pika-h3-flex" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-pika-h3-flex" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -134,10 +135,10 @@
       <p class="lead">El texto se convierte en video con audio sincronizado, en tu máquina, sin nube y sin créditos. Aquí está la receta que funcionó, incluida la trampa de memoria que casi bloquea la computadora.</p>
       <div class="cta">
         <a class="btn" href="#guia">Empezar la guía</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/pika-h3-flex" target="_blank" rel="noopener">Ver en GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-pika-h3-flex" target="_blank" rel="noopener">Ver en GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-es.jpg" alt="Banner: Pika Flex local — video con sonido en 6 pasos, en tu DGX"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Banner: Pika Flex local — video con sonido en 6 pasos, en tu DGX"></figure>
   </div>
 </header>
 
@@ -150,7 +151,7 @@
   <span class="chip">Qué es</span>
   <h2>Video y sonido en la misma pasada, en casa</h2>
   <p class="sub">Pika publicó los pesos de Flex el 29/10/2026. Los descargamos, configuramos y probamos en un DGX Spark (GB10, 128 GB de memoria unificada).</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" alt="Banner con los 6 puntos del kit: 6 pasos, video + audio, ComfyUI, memoria unificada, protección de memoria, ejemplos reales" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Banner con los 6 puntos del kit: 6 pasos, video + audio, ComfyUI, memoria unificada, protección de memoria, ejemplos reales" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>⚡ 6 pasos, no 50</h3><p>Pika entrenó Flex para generar en 6 etapas de eliminación de ruido. En la práctica, la generación en sí tarda unos 30 s en un clip corto.</p></div>
     <div class="card"><h3>🔊 Video con sonido</h3><p>La misma pasada genera imagen y audio: viento, pasos, salpicaduras, música. Describes la escena y el sonido en el prompt.</p></div>
@@ -199,7 +200,7 @@ ls models/diffusion_models models/text_encoders models/vae</pre></div>
   <div class="step"><div class="b">1</div><div>
     <h3>Descarga el kit</h3>
     <p>Scripts, workflows y ejemplos.</p>
-<pre><span class="k">git clone https://github.com/linnoff88-dev/pika-h3-flex && cd pika-h3-flex</span></pre>
+<pre><span class="k">git clone https://github.com/linnoff88-dev/arckhe-pika-h3-flex && cd pika-h3-flex</span></pre>
   </div></div>
 
   <div class="step"><div class="b">2</div><div>
@@ -279,7 +280,7 @@ ls models/diffusion_models models/text_encoders models/vae</pre></div>
   <div class="wrap">
     <div class="pill">Pika H3 Flex</div><div class="pill">MiniMax H3</div><div class="pill">ComfyUI</div><div class="pill">DGX Spark</div>
     <p style="margin-top:18px">Pika H3 Flex en DGX · los LoRA son de Pika (licencia comunitaria de MiniMax H3) ·
-      <a href="https://github.com/linnoff88-dev/pika-h3-flex">linnoff88-dev/pika-h3-flex</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-pika-h3-flex">linnoff88-dev/pika-h3-flex</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
