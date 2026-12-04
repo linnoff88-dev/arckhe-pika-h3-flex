@@ -1,6 +1,6 @@
 # Pika H3 Flex on DGX
 
-[![Pika H3 Flex on DGX](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-pika-h3-flex/guia/en/)
+[![Pika H3 Flex on DGX](https://linnoff88-dev.github.io/arckhe-pika-h3-flex/guia/)](https://linnoff88-dev.github.io/arckhe-pika-h3-flex/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
