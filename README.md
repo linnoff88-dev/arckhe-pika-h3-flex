@@ -84,4 +84,4 @@ Mais prompts prontos (gaúcho no pampa, robô humanoide, temporal no litoral, es
 - Testado em 09/11/2026 no DGX Spark com ComfyUI 0.33.0.
 
 ---
-**ARCKHÉ AI** — https://linnoff88-dev.github.io/arckhe-pika-h3-flex
+**ARCKHÉ AI** — https://linnoff88-dev.github.io/arckhe-pika-h3-flex/
